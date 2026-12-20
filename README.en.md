@@ -26,3 +26,7 @@ The converter accepts JPG, PNG, WebP and other formats your browser can open. HE
 ## Offline use
 
 Unzip the download and open [index.html](index.html) in a browser with JavaScript enabled. The file contains the entire converter.
+
+## Licence
+
+I allow personal, non-commercial use and private changes to the converter. Commercial use and redistribution require my written permission. Your photos and the PDFs you create are outside the scope of these terms. [Full licence](LICENSE)

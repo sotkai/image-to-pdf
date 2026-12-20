@@ -22,7 +22,28 @@
 <div class="field"><label for="quality">Качество</label><select id="quality"><option value="lossless">Без дополнительной потери качества</option><option value="0.95">Высокое (JPEG 95%)</option><option value="0.82">Оптимальное (JPEG 82%)</option><option value="0.60">Малый размер (JPEG 60%)</option></select></div><p class="hint">Режим без потерь сохраняет разрешение и декодированные пиксели; PDF может быть больше исходных файлов. Прозрачность заменяется белым фоном.</p>
 <div class="field"><label for="mode">Результат</label><select id="mode"><option value="combined">Один PDF из всех изображений</option><option value="separate">Отдельный PDF для каждого</option></select></div>
 <button id="convert" class="btn primary full" disabled type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Создать PDF</button><progress id="progress" value="0" max="1" hidden></progress><div id="status" class="status" role="status" aria-live="polite">Выберите хотя бы одно изображение.</div><div id="downloads" style="display:grid;gap:8px;margin-top:10px"></div></section></div>
-<p class="footer">Конвертация выполняется внутри браузера. Подписи и печати остаются частью изображения; распознавание текста не выполняется. GIF сохраняется как один кадр. HEIC зависит от поддержки браузера.</p></main>
+<p class="footer">Конвертация выполняется внутри браузера. Подписи и печати остаются частью изображения; распознавание текста не выполняется. GIF сохраняется как один кадр. HEIC зависит от поддержки браузера.</p><details class="footer"><summary style="cursor:pointer">Условия использования · Licence</summary><div style="white-space:pre-wrap;text-align:left;overflow-wrap:anywhere">SOTKAI PDF
+Copyright © 2026 SOTKAI
+
+Лицензия на использование
+
+Разрешаю бесплатно пользоваться конвертером в браузере, сохранять его для работы без интернета, изучать и изменять код для личного некоммерческого использования. Можно делиться ссылкой на конвертер. Эти условия не распространяются на ваши изображения и созданные из них PDF.
+
+Для коммерческого использования, продажи, включения в платный продукт или услугу, публикации и распространения оригинала или изменённых копий нужно моё предварительное письменное разрешение.
+
+Сохраняйте это уведомление в копиях. Условия касаются только моих материалов. Для сторонних компонентов действуют лицензии их авторов. Права, которые даёт закон или соглашение с GitHub, сохраняются. Все остальные права я оставляю за собой.
+
+Я предоставляю материалы как есть, без гарантий в пределах, допускаемых законом.
+
+Terms of use
+
+I grant you a free, non-exclusive licence to use the converter in a browser, save an offline copy, and study and modify the code for personal, non-commercial use. You may share links to the converter. These terms do not cover your images or the PDFs you create from them.
+
+Commercial use, sale, inclusion in a paid product or service, publication and distribution of the original or modified copies require my prior written permission.
+
+Keep this notice with copies. These terms cover only my own work. Third-party components remain under their respective licences. Rights under applicable law and the GitHub Terms of Service are unaffected. I reserve all other rights.
+
+I provide the materials as is, without warranties to the extent permitted by law.</div></details></main>
 <script>
 'use strict';
 const $=id=>document.getElementById(id), items=[];let selected=null,busy=false,nextId=0,previewSeq=0,outputUrls=[];
